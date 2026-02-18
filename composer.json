@@ -19,7 +19,7 @@
   "require": {
     "php": ">=8.2",
     "ext-intl": "*",
-    "damienharper/auditor": "^3.2",
+    "damienharper/auditor": "dev-3.x-extra-fields",
     "doctrine/doctrine-bundle": "^2.0|^3.0",
     "symfony/asset": "^5.4|^6.4|^7.0|^8.0",
     "symfony/doctrine-bridge": "^5.4|^6.4|^7.0|^8.0",
